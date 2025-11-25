@@ -1,0 +1,7 @@
+# gymnasium Included in IsaacLab
+# matplotlib Included in IsaacLab
+# numpy Included in IsaacLab
+# pyyaml Included in IsaacLab
+# tensorboardX Included in IsaacLab
+# torch>=1.9.1 Included in IsaacLab
+# wandb>=0.17.4 Included in IsaacLab, but older version (0.12.21)
